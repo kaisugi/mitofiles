@@ -30,8 +30,7 @@ fish_add_path --global --move --path $HOME/.opencode/bin
 fish_add_path --global --move --path $HOME/.local/bin
 
 # Node.js
-# conf.d/nvm.fish は対話シェルでしか default を有効化しないので、ここで補う
-set -q nvm_default_version; or set -g nvm_default_version lts
+set -g nvm_default_version lts
 set -q nvm_current_version; or nvm use --silent $nvm_default_version
 
 # Vim
